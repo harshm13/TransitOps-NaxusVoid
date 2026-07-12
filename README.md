@@ -124,18 +124,93 @@ Visual insights including:
 ```
 TransitOps
 │
-├── assets/
-├── src/
-│   ├── components/
-│   ├── App.tsx
-│   ├── main.tsx
-│   └── ...
+frontend/
+
+├── index.html
+├── login.html
+├── vehicles.html
+├── drivers.html
+├── trips.html
+├── maintenance.html
+├── fuel.html
+├── expenses.html
+├── reports.html
+├── profile.html
 │
-├── server.ts
-├── vite.config.ts
-├── package.json
-├── tsconfig.json
-└── README.md
+├── css/
+│   ├── style.css
+│   ├── dashboard.css
+│   ├── forms.css
+│   └── tables.css
+│
+├── js/
+│   ├── auth.js
+│   ├── dashboard.js
+│   ├── vehicles.js
+│   ├── drivers.js
+│   ├── trips.js
+│   ├── maintenance.js
+│   ├── reports.js
+│   ├── data.js
+│   └── utils.js
+│
+└── assets/
+backend/
+    │
+    ├── config/
+    │   ├── db.js
+    │   └── jwt.js
+    │
+    ├── controllers/
+    │   ├── authController.js
+    │   ├── vehicleController.js
+    │   ├── driverController.js
+    │   ├── tripController.js
+    │   ├── maintenanceController.js
+    │   ├── expenseController.js
+    │   ├── analyticsController.js
+    │   └── dashboardController.js
+    │
+    ├── middleware/
+    │   ├── auth.js
+    │   ├── role.js
+    │   └── errorHandler.js
+    │
+    ├── models/
+    │   ├── User.js
+    │   ├── Vehicle.js
+    │   ├── Driver.js
+    │   ├── Trip.js
+    │   ├── Maintenance.js
+    │   ├── FuelLog.js
+    │   └── Expense.js
+    │
+    ├── routes/
+    │   ├── authRoutes.js
+    │   ├── vehicleRoutes.js
+    │   ├── driverRoutes.js
+    │   ├── tripRoutes.js
+    │   ├── maintenanceRoutes.js
+    │   ├── expenseRoutes.js
+    │   ├── analyticsRoutes.js
+    │   └── dashboardRoutes.js
+    │
+    ├── services/
+    │   ├── analyticsService.js
+    │   ├── maintenanceService.js
+    │   ├── tripService.js
+    │   └── notificationService.js
+    │
+    ├── utils/
+    │   ├── validators.js
+    │   ├── statusManager.js
+    │   ├── calculateROI.js
+    │   ├── fuelEfficiency.js
+    │   └── csvExport.js
+    │
+    ├── server.js
+    ├── package.json
+    └── .env
 ```
 
 ---
