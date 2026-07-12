@@ -101,9 +101,7 @@ Visual insights including:
 # 🛠 Tech Stack
 
 ## Frontend
-
 - React
-- TypeScript
 - Vite
 - Tailwind CSS
 - Lucide Icons
@@ -283,6 +281,18 @@ http://localhost:3000
 
 - Full Stack Developer
 - GitHub: https://github.com/harshm13
+
+### Shilpan Gajjar 
+
+- GitHub: https://github.com/shilp-dev
+
+### Prince Christian
+
+- GitHub: https://github.com/princeac23
+
+### Dhruvin Panchal
+
+- GitHub: https://github.com/dhruvinp07
 
 ---
 
