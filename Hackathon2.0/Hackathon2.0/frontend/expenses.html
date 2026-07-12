@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Expense Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li class="active"><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Expense Management</h1>
+<p>Track and manage operational expenses.</p>
+</div>
+
+<div class="topbar-right">
+
+<input type="search" placeholder="Search Expense">
+
+<button class="btn">
+<i class="fa-solid fa-plus"></i>
+Add Expense
+</button>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-wallet"></i>
+<h2>₹8.45L</h2>
+<p>Total Expenses</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-gas-pump"></i>
+<h2>₹3.25L</h2>
+<p>Fuel Expenses</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+<h2>₹1.45L</h2>
+<p>Maintenance</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-file-invoice-dollar"></i>
+<h2>215</h2>
+<p>Total Records</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Expense Records</h2>
+
+<select>
+<option>All Categories</option>
+<option>Fuel</option>
+<option>Maintenance</option>
+<option>Driver Salary</option>
+<option>Toll Tax</option>
+<option>Insurance</option>
+<option>Other</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Expense ID</th>
+<th>Date</th>
+<th>Category</th>
+<th>Description</th>
+<th>Amount</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>EX001</td>
+<td>12 Jul 2026</td>
+<td>Fuel</td>
+<td>Diesel Refill</td>
+<td>₹21,500</td>
+<td>Paid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>EX002</td>
+<td>11 Jul 2026</td>
+<td>Maintenance</td>
+<td>Engine Service</td>
+<td>₹18,000</td>
+<td>Paid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>EX003</td>
+<td>10 Jul 2026</td>
+<td>Toll Tax</td>
+<td>National Highway Toll</td>
+<td>₹2,350</td>
+<td>Paid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>EX004</td>
+<td>09 Jul 2026</td>
+<td>Driver Salary</td>
+<td>Monthly Salary</td>
+<td>₹35,000</td>
+<td>Pending</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>EX005</td>
+<td>08 Jul 2026</td>
+<td>Insurance</td>
+<td>Vehicle Insurance Renewal</td>
+<td>₹28,000</td>
+<td>Paid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Expense Summary</h2>
+
+<ul class="summary-list">
+
+<li>Total Monthly Expense : <strong>₹8.45L</strong></li>
+<li>Fuel Expense : <strong>₹3.25L</strong></li>
+<li>Maintenance Cost : <strong>₹1.45L</strong></li>
+<li>Driver Salaries : <strong>₹2.10L</strong></li>
+<li>Insurance Expense : <strong>₹72,000</strong></li>
+<li>Other Expenses : <strong>₹93,000</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Recent Expense Alerts</h2>
+
+<table>
+
+<tr>
+<th>Category</th>
+<th>Alert</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>Fuel</td>
+<td>Fuel budget exceeded by 8%</td>
+<td>Warning</td>
+</tr>
+
+<tr>
+<td>Maintenance</td>
+<td>Pending workshop payment</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>Insurance</td>
+<td>Renewal due this month</td>
+<td>Reminder</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>

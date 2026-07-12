@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>TransitOps | Create Trip</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>TransitOps</h2>
+
+<p>Smart Transport Platform</p>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="vehicles.html">
+<i class="fa-solid fa-truck"></i>
+Vehicles
+</a>
+</li>
+
+<li>
+<a href="drivers.html">
+<i class="fa-solid fa-id-card"></i>
+Drivers
+</a>
+</li>
+
+<li class="active">
+<a href="createtrip.html">
+<i class="fa-solid fa-route"></i>
+Create Trip
+</a>
+</li>
+
+<li>
+<a href="maintenance.html">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+Maintenance
+</a>
+</li>
+
+<li>
+<a href="fuel.html">
+<i class="fa-solid fa-gas-pump"></i>
+Fuel
+</a>
+</li>
+
+<li>
+<a href="expenses.html">
+<i class="fa-solid fa-wallet"></i>
+Expenses
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<i class="fa-solid fa-chart-line"></i>
+Reports
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+Profile
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="main-content">
+
+<!-- Header -->
+
+<header class="topbar">
+
+<div>
+
+<h1>Create Transport Trip</h1>
+
+<p>Schedule a new transport trip for your fleet.</p>
+
+</div>
+
+<div class="top-actions">
+
+<button class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back
+
+</button>
+
+</div>
+
+</header>
+
+<!-- Form -->
+
+<section class="trip-card">
+
+<h2>
+
+<i class="fa-solid fa-route"></i>
+
+Trip Information
+
+</h2>
+
+<form>
+
+<div class="form-grid">
+
+<div class="form-group">
+
+<label>Trip ID</label>
+
+<input
+type="text"
+placeholder="TRP-0001">
+
+</div>
+
+<div class="form-group">
+
+<label>Vehicle</label>
+
+<select>
+
+<option>Select Vehicle</option>
+
+<option>Truck MH12AB1234</option>
+
+<option>Bus GJ01CD5678</option>
+
+<option>Mini Truck RJ14EF9999</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Driver</label>
+
+<select>
+
+<option>Select Driver</option>
+
+<option>Rahul Sharma</option>
+
+<option>Amit Patel</option>
+
+<option>Vikram Singh</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Trip Type</label>
+
+<select>
+
+<option>Delivery</option>
+
+<option>Passenger</option>
+
+<option>Rental</option>
+
+<option>Emergency</option>
+
+</select>
+
+</div>
+
+<div class="form-group">
+
+<label>Source</label>
+
+<input
+type="text"
+placeholder="Pickup Location">
+
+</div>
+
+<div class="form-group">
+
+<label>Destination</label>
+
+<input
+type="text"
+placeholder="Destination Location">
+
+</div>
+
+<div class="form-group">
+
+<label>Departure Date</label>
+
+<input type="date">
+
+</div>
+
+<div class="form-group">
+
+<label>Departure Time</label>
+
+<input type="time">
+
+</div>
+
+<div class="form-group">
+
+<label>Expected Arrival</label>
+
+<input type="datetime-local">
+
+</div>
+
+<div class="form-group">
+
+<label>Estimated Distance (KM)</label>
+
+<input
+type="number"
+placeholder="Distance">
+
+</div>
+
+<div class="form-group">
+
+<label>Estimated Fuel (L)</label>
+
+<input
+type="number"
+placeholder="Fuel Required">
+
+</div>
+
+<div class="form-group">
+
+<label>Trip Status</label>
+
+<select>
+
+<option>Scheduled</option>
+
+<option>In Progress</option>
+
+<option>Completed</option>
+
+<option>Cancelled</option>
+
+</select>
+
+</div>
+
+<div class="form-group full-width">
+
+<label>Cargo Type</label>
+
+<input
+type="text"
+placeholder="Electronics / Furniture / Food / Passengers">
+
+</div>
+
+<div class="form-group full-width">
+
+<label>Special Instructions</label>
+
+<textarea
+rows="6"
+placeholder="Enter additional notes for driver or transport manager..."></textarea>
+
+</div>
+
+</div>
+
+<div class="button-group"><button
+type="button"
+class="save-btn"
+onclick="window.location.href='trips.html'">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Trip
+
+</button>
+
+<button
+type="reset"
+class="reset-btn">
+
+<i class="fa-solid fa-rotate-left"></i>
+
+Reset
+
+</button>
+
+</div>
+
+</form>
+
+</section>
+
+</main>
+
+</div>
+
+</body>
+
+</html>

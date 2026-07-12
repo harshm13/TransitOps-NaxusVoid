@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2> TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li class="active">
+<a href="index.html">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</a>
+</li>
+
+<li>
+<a href="vehicles.html">
+<i class="fa-solid fa-truck"></i>
+<span>Vehicles</span>
+</a>
+</li>
+
+<li>
+<a href="drivers.html">
+<i class="fa-solid fa-id-card"></i>
+<span>Drivers</span>
+</a>
+</li>
+
+<li>
+<a href="trips.html">
+<i class="fa-solid fa-route"></i>
+<span>Trips</span>
+</a>
+</li>
+
+<li>
+<a href="maintenance.html">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+<span>Maintenance</span>
+</a>
+</li>
+
+<li>
+  <a href="fuel.html"> <!-- Fixed: fule.html -> fuel.html -->
+    <i class="fa-solid fa-gas-pump"></i>
+    <span>Fuel</span>
+  </a>
+</li>
+
+<li>
+<a href="expenses.html">
+<i class="fa-solid fa-wallet"></i>
+<span>Expenses</span>
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<i class="fa-solid fa-chart-column"></i>
+<span>Reports</span>
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+<span>Profile</span>
+</a>
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Dashboard</h1>
+<p>Welcome to TransitOps Smart Transport Operation Platform</p>
+</div>
+
+<div class="topbar-right">
+
+<button class="icon-btn">
+<i class="fa-solid fa-bell"></i>
+</button>
+
+<button class="icon-btn">
+<i class="fa-solid fa-gear"></i>
+</button>
+
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-truck"></i>
+<h2>156</h2>
+<p>Total Vehicles</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-id-card"></i>
+<h2>82</h2>
+<p>Drivers</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-route"></i>
+<h2>39</h2>
+<p>Active Trips</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-indian-rupee-sign"></i>
+<h2>₹8.5L</h2>
+<p>Monthly Revenue</p>
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Recent Trips</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>Trip ID</th>
+<th>Vehicle</th>
+<th>Driver</th>
+<th>Status</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>TR001</td>
+<td>GJ01AB1234</td>
+<td>Rahul Patel</td>
+<td>Running</td>
+</tr>
+
+<tr>
+<td>TR002</td>
+<td>MH12XY5678</td>
+<td>Amit Sharma</td>
+<td>Delivered</td>
+</tr>
+
+<tr>
+<td>TR003</td>
+<td>RJ14PQ2233</td>
+<td>Rakesh Kumar</td>
+<td>Loading</td>
+</tr>
+
+<tr>
+<td>TR004</td>
+<td>GJ18EF4521</td>
+<td>Deepak Singh</td>
+<td>Scheduled</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<div class="panel">
+
+<h2>Today's Summary</h2>
+
+<div class="summary">
+
+<div class="summary-item">
+<h3>12</h3>
+<p>Trips Completed</p>
+</div>
+
+<div class="summary-item">
+<h3>3</h3>
+<p>Maintenance Due</p>
+</div>
+
+<div class="summary-item">
+<h3>₹45,000</h3>
+<p>Fuel Cost</p>
+</div>
+
+<div class="summary-item">
+<h3>96%</h3>
+<p>On-Time Delivery</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Quick Actions</h2>
+
+<div class="actions">
+
+<button><a href="vehicles.html" class="btn">Add Vehicle</a></button>
+
+<button><a href="drivers.html" class="btn">Add Driver</a></button>
+
+<button><a href="trips.html" class="btn">Create Trip</a></button>
+
+<button><a href="maintenance.html" class="btn">Schedule Service</a></button>
+
+<button><a href="fuel.html" class="btn">Add Fuel Record</a></button>
+
+<button><a href="reports.html" class="btn">Generate Report</a></button>
+
+</div>
+
+</div>
+
+<div class="panel">
+
+<h2>Notifications</h2>
+
+<ul class="notifications">
+
+<li>Truck <strong>GJ01AB1234</strong> requires servicing tomorrow.</li>
+
+<li>Driver <strong>Rahul Patel</strong> completed Trip TR001.</li>
+
+<li>Fuel expense exceeded today's target by ₹2,300.</li>
+
+<li>Insurance expires this week for two vehicles.</li>
+
+<li>Three new trips are awaiting approval.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer class="footer">
+
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>

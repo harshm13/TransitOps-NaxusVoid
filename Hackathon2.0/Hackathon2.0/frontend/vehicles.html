@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Vehicle Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li class="active"><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Vehicle Management</h1>
+<p>Manage your complete fleet from one place.</p>
+</div>
+
+<!-- 1. Locate the topbar-right div (around lines 53-62) and update the button to this: -->
+<div class="topbar-right">
+  <input type="search" placeholder="Search Vehicle">
+  <button class="btn" id="addVehicleBtn">
+    <i class="fa-solid fa-plus"></i> Add Vehicle
+  </button>
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-truck"></i>
+<h2>156</h2>
+<p>Total Vehicles</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-circle-check"></i>
+<h2>128</h2>
+<p>Available</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-road"></i>
+<h2>22</h2>
+<p>On Trip</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+<h2>6</h2>
+<p>Maintenance</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Fleet List</h2>
+
+<select>
+<option>All Types</option>
+<option>Truck</option>
+<option>Mini Truck</option>
+<option>Trailer</option>
+<option>Pickup</option>
+<option>Van</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Vehicle ID</th>
+<th>Registration No.</th>
+<th>Type</th>
+<th>Driver</th>
+<th>Capacity</th>
+<th>Status</th>
+<th>Insurance</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>VH001</td>
+<td>GJ01AB1234</td>
+<td>Truck</td>
+<td>Rahul Patel</td>
+<td>18 Ton</td>
+<td>Available</td>
+<td>Valid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>VH002</td>
+<td>MH12XY5678</td>
+<td>Trailer</td>
+<td>Amit Sharma</td>
+<td>30 Ton</td>
+<td>On Trip</td>
+<td>Valid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>VH003</td>
+<td>RJ14PQ2233</td>
+<td>Mini Truck</td>
+<td>Rakesh Kumar</td>
+<td>8 Ton</td>
+<td>Maintenance</td>
+<td>Expires Soon</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>VH004</td>
+<td>GJ18EF4521</td>
+<td>Pickup</td>
+<td>Deepak Singh</td>
+<td>2 Ton</td>
+<td>Available</td>
+<td>Valid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>VH005</td>
+<td>MH20KL4523</td>
+<td>Van</td>
+<td>Vikas Mehta</td>
+<td>1.5 Ton</td>
+<td>Available</td>
+<td>Valid</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Fleet Summary</h2>
+
+<ul class="summary-list">
+
+<li>Total Distance Covered : <strong>2,45,680 km</strong></li>
+<li>Average Mileage : <strong>8.3 km/L</strong></li>
+<li>Fuel Consumption : <strong>18,450 L</strong></li>
+<li>Vehicles Due for Service : <strong>6</strong></li>
+<li>Insurance Expiring : <strong>3</strong></li>
+<li>Registration Renewal : <strong>2</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Maintenance Alerts</h2>
+
+<table>
+
+<tr>
+<th>Vehicle</th>
+<th>Service</th>
+<th>Due Date</th>
+</tr>
+
+<tr>
+<td>GJ01AB1234</td>
+<td>Engine Service</td>
+<td>18 Jul 2026</td>
+</tr>
+
+<tr>
+<td>RJ14PQ2233</td>
+<td>Brake Check</td>
+<td>20 Jul 2026</td>
+</tr>
+
+<tr>
+<td>MH20KL4523</td>
+<td>Tyre Replacement</td>
+<td>25 Jul 2026</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+<!-- Insert this modal block inside vehicles.html right before the </body> tag -->
+
+
+
+</body>
+</html>

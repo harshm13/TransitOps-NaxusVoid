@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Maintenance Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li class="active"><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Maintenance Management</h1>
+<p>Monitor and schedule vehicle maintenance.</p>
+</div>
+
+<div class="topbar-right">
+
+<input type="search" placeholder="Search Vehicle">
+
+<button class="btn">
+<i class="fa-solid fa-plus"></i>
+Schedule Service
+</button>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+<h2>18</h2>
+<p>Total Services</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-triangle-exclamation"></i>
+<h2>6</h2>
+<p>Pending Services</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-circle-check"></i>
+<h2>10</h2>
+<p>Completed</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-indian-rupee-sign"></i>
+<h2>₹1.45L</h2>
+<p>Maintenance Cost</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Maintenance Schedule</h2>
+
+<select>
+<option>All Status</option>
+<option>Pending</option>
+<option>In Progress</option>
+<option>Completed</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Service ID</th>
+<th>Vehicle</th>
+<th>Service Type</th>
+<th>Workshop</th>
+<th>Due Date</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>MS001</td>
+<td>GJ01AB1234</td>
+<td>Engine Service</td>
+<td>ABC Motors</td>
+<td>18 Jul 2026</td>
+<td>Pending</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>MS002</td>
+<td>MH12XY5678</td>
+<td>Brake Inspection</td>
+<td>AutoCare Garage</td>
+<td>20 Jul 2026</td>
+<td>In Progress</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>MS003</td>
+<td>RJ14PQ2233</td>
+<td>Tyre Replacement</td>
+<td>Speed Wheels</td>
+<td>22 Jul 2026</td>
+<td>Completed</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>MS004</td>
+<td>GJ18EF4521</td>
+<td>Oil Change</td>
+<td>Prime Service</td>
+<td>24 Jul 2026</td>
+<td>Pending</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>MS005</td>
+<td>MH20KL4523</td>
+<td>Battery Check</td>
+<td>AutoFix</td>
+<td>27 Jul 2026</td>
+<td>Pending</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Maintenance Summary</h2>
+
+<ul class="summary-list">
+
+<li>Vehicles Under Service : <strong>6</strong></li>
+<li>Completed This Month : <strong>10</strong></li>
+<li>Average Service Cost : <strong>₹8,500</strong></li>
+<li>Upcoming Services : <strong>8</strong></li>
+<li>Overdue Services : <strong>2</strong></li>
+<li>Total Workshops : <strong>5</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Upcoming Service Alerts</h2>
+
+<table>
+
+<tr>
+<th>Vehicle</th>
+<th>Service</th>
+<th>Date</th>
+</tr>
+
+<tr>
+<td>GJ01AB1234</td>
+<td>Engine Service</td>
+<td>18 Jul 2026</td>
+</tr>
+
+<tr>
+<td>MH12XY5678</td>
+<td>Brake Inspection</td>
+<td>20 Jul 2026</td>
+</tr>
+
+<tr>
+<td>GJ18EF4521</td>
+<td>Oil Change</td>
+<td>24 Jul 2026</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>

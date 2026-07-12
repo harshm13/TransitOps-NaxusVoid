@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Fuel Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li class="active"><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Fuel Management</h1>
+<p>Track fuel consumption and monitor fuel expenses.</p>
+</div>
+
+<div class="topbar-right">
+
+<input type="search" placeholder="Search Vehicle">
+
+<button class="btn">
+<i class="fa-solid fa-plus"></i>
+Add Fuel Record
+</button>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-gas-pump"></i>
+<h2>18,450 L</h2>
+<p>Total Fuel Used</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-indian-rupee-sign"></i>
+<h2>₹3.25L</h2>
+<p>Fuel Cost</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-road"></i>
+<h2>8.4 km/L</h2>
+<p>Average Mileage</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-file-invoice"></i>
+<h2>145</h2>
+<p>Fuel Records</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Fuel Records</h2>
+
+<select>
+<option>All Fuel Types</option>
+<option>Diesel</option>
+<option>Petrol</option>
+<option>CNG</option>
+<option>Electric</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Record ID</th>
+<th>Date</th>
+<th>Vehicle</th>
+<th>Fuel Type</th>
+<th>Quantity</th>
+<th>Cost</th>
+<th>Mileage</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>FR001</td>
+<td>12 Jul 2026</td>
+<td>GJ01AB1234</td>
+<td>Diesel</td>
+<td>220 L</td>
+<td>₹21,500</td>
+<td>8.5 km/L</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>FR002</td>
+<td>11 Jul 2026</td>
+<td>MH12XY5678</td>
+<td>Diesel</td>
+<td>180 L</td>
+<td>₹17,850</td>
+<td>7.9 km/L</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>FR003</td>
+<td>10 Jul 2026</td>
+<td>RJ14PQ2233</td>
+<td>CNG</td>
+<td>65 kg</td>
+<td>₹4,900</td>
+<td>18.2 km/kg</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>FR004</td>
+<td>09 Jul 2026</td>
+<td>GJ18EF4521</td>
+<td>Diesel</td>
+<td>195 L</td>
+<td>₹18,900</td>
+<td>8.1 km/L</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>FR005</td>
+<td>08 Jul 2026</td>
+<td>MH20KL4523</td>
+<td>Petrol</td>
+<td>58 L</td>
+<td>₹6,150</td>
+<td>12.6 km/L</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Fuel Summary</h2>
+
+<ul class="summary-list">
+
+<li>Monthly Consumption : <strong>18,450 L</strong></li>
+<li>Monthly Fuel Cost : <strong>₹3.25L</strong></li>
+<li>Average Mileage : <strong>8.4 km/L</strong></li>
+<li>Best Performing Vehicle : <strong>GJ18EF4521</strong></li>
+<li>Lowest Mileage Vehicle : <strong>MH12XY5678</strong></li>
+<li>Fuel Budget Used : <strong>91%</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Fuel Alerts</h2>
+
+<table>
+
+<tr>
+<th>Vehicle</th>
+<th>Issue</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>MH12XY5678</td>
+<td>High Fuel Consumption</td>
+<td>Warning</td>
+</tr>
+
+<tr>
+<td>RJ14PQ2233</td>
+<td>Fuel Record Pending</td>
+<td>Pending</td>
+</tr>
+
+<tr>
+<td>GJ18EF4521</td>
+<td>Excellent Mileage</td>
+<td>Normal</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Trip Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li class="active"><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Trip Management</h1>
+<p>Monitor and manage all transport trips.</p>
+</div>
+
+<div class="topbar-right">
+
+<input type="search" placeholder="Search Trip">
+<button class="btn" type="button" onclick="window.location.href='createtrip.html'">
+    <i class="fa-solid fa-plus"></i>
+    Create Trip
+</button>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-route"></i>
+<h2>325</h2>
+<p>Total Trips</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-truck-fast"></i>
+<h2>42</h2>
+<p>Active Trips</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-circle-check"></i>
+<h2>268</h2>
+<p>Completed</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-clock"></i>
+<h2>15</h2>
+<p>Scheduled</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Trip List</h2>
+
+<select>
+<option>All Status</option>
+<option>Scheduled</option>
+<option>In Progress</option>
+<option>Completed</option>
+<option>Cancelled</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Trip ID</th>
+<th>Vehicle</th>
+<th>Driver</th>
+<th>Source</th>
+<th>Destination</th>
+<th>Departure</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>TR001</td>
+<td>GJ01AB1234</td>
+<td>Rahul Patel</td>
+<td>Ahmedabad</td>
+<td>Surat</td>
+<td>08:30 AM</td>
+<td>In Progress</td>
+<td>
+<button>View</button>
+<button>Track</button>
+</td>
+</tr>
+
+<tr>
+<td>TR002</td>
+<td>MH12XY5678</td>
+<td>Amit Sharma</td>
+<td>Mumbai</td>
+<td>Pune</td>
+<td>09:00 AM</td>
+<td>Completed</td>
+<td>
+<button>View</button>
+<button>Invoice</button>
+</td>
+</tr>
+
+<tr>
+<td>TR003</td>
+<td>RJ14PQ2233</td>
+<td>Rakesh Kumar</td>
+<td>Jaipur</td>
+<td>Delhi</td>
+<td>11:00 AM</td>
+<td>Scheduled</td>
+<td>
+<button>View</button>
+<button>Start</button>
+</td>
+</tr>
+
+<tr>
+<td>TR004</td>
+<td>GJ18EF4521</td>
+<td>Deepak Singh</td>
+<td>Rajkot</td>
+<td>Vadodara</td>
+<td>01:30 PM</td>
+<td>In Progress</td>
+<td>
+<button>View</button>
+<button>Track</button>
+</td>
+</tr>
+
+<tr>
+<td>TR005</td>
+<td>MH20KL4523</td>
+<td>Vikas Mehta</td>
+<td>Nashik</td>
+<td>Aurangabad</td>
+<td>03:00 PM</td>
+<td>Scheduled</td>
+<td>
+<button>View</button>
+<button>Start</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Today's Trip Summary</h2>
+
+<ul class="summary-list">
+
+<li>Total Distance : <strong>8,750 km</strong></li>
+<li>Average Trip Time : <strong>6.2 Hours</strong></li>
+<li>Fuel Consumed : <strong>1,820 Litres</strong></li>
+<li>Completed Deliveries : <strong>38</strong></li>
+<li>Pending Deliveries : <strong>12</strong></li>
+<li>Delayed Trips : <strong>3</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>Upcoming Trips</h2>
+
+<table>
+
+<tr>
+<th>Date</th>
+<th>Vehicle</th>
+<th>Destination</th>
+</tr>
+
+<tr>
+<td>13 Jul 2026</td>
+<td>GJ21AB4589</td>
+<td>Bhavnagar</td>
+</tr>
+
+<tr>
+<td>13 Jul 2026</td>
+<td>MH18ZX4589</td>
+<td>Nagpur</td>
+</tr>
+
+<tr>
+<td>14 Jul 2026</td>
+<td>RJ09PQ3321</td>
+<td>Jodhpur</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TransitOps | Add Driver</title>
+
+<link rel="stylesheet" href="css/style.css ">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>TransitOps</h2>
+
+<p>Smart Transport Platform</p>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</a>
+</li>
+
+<li>
+<a href="vehicles.html">
+<i class="fa-solid fa-truck"></i>
+Vehicles
+</a>
+</li>
+
+<li class="active">
+<a href="adddriver.html">
+<i class="fa-solid fa-id-card"></i>
+Add Driver
+</a>
+</li>
+
+<li>
+<a href="createtrip.html">
+<i class="fa-solid fa-route"></i>
+Create Trip
+</a>
+</li>
+
+<li>
+<a href="maintenance.html">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+Maintenance
+</a>
+</li>
+
+<li>
+<a href="fuel.html">
+<i class="fa-solid fa-gas-pump"></i>
+Fuel
+</a>
+</li>
+
+<li>
+<a href="expenses.html">
+<i class="fa-solid fa-wallet"></i>
+Expenses
+</a>
+</li>
+
+<li>
+<a href="reports.html">
+<i class="fa-solid fa-chart-line"></i>
+Reports
+</a>
+</li>
+
+<li>
+<a href="profile.html">
+<i class="fa-solid fa-user"></i>
+Profile
+</a>
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- Main Content -->
+
+<main class="main-content">
+
+<!-- Header -->
+
+<header class="topbar">
+
+<div>
+
+<h1>Add New Driver</h1>
+
+<p>Register a new driver into the TransitOps fleet management system.</p>
+
+</div>
+
+<div class="top-actions">
+
+<a href="drivers.html" class="back-btn">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Back to Drivers
+
+</a>
+
+</div>
+
+</header>
+
+<!-- Driver Form -->
+
+<section class="driver-card">
+
+<h2>
+
+<i class="fa-solid fa-user-plus"></i>
+
+Driver Information
+
+</h2>
+
+<form action="#" method="post" enctype="multipart/form-data">
+
+<div class="form-grid">
+
+<!-- Driver ID -->
+
+<div class="form-group">
+
+<label for="driverId">
+
+<i class="fa-solid fa-hashtag"></i>
+
+Driver ID
+
+</label>
+
+<input
+type="text"
+id="driverId"
+placeholder="DRV-0001"
+required>
+
+</div>
+
+<!-- Full Name -->
+
+<div class="form-group">
+
+<label for="driverName">
+
+<i class="fa-solid fa-user"></i>
+
+Full Name
+
+</label>
+
+<input
+type="text"
+id="driverName"
+placeholder="Enter Driver Name"
+required>
+
+</div>
+
+<!-- Email -->
+
+<div class="form-group">
+
+<label for="email">
+
+<i class="fa-solid fa-envelope"></i>
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+placeholder="example@email.com">
+
+</div>
+
+<!-- Phone -->
+
+<div class="form-group">
+
+<label for="phone">
+
+<i class="fa-solid fa-phone"></i>
+
+Mobile Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+placeholder="+91 9876543210"
+required>
+
+</div>
+
+<!-- Date of Birth -->
+
+<div class="form-group">
+
+<label for="dob">
+
+<i class="fa-solid fa-calendar"></i>
+
+Date of Birth
+
+</label>
+
+<input
+type="date"
+id="dob">
+
+</div>
+
+<!-- Gender -->
+
+<div class="form-group">
+
+<label for="gender">
+
+<i class="fa-solid fa-venus-mars"></i>
+
+Gender
+
+</label>
+
+<select id="gender">
+
+<option value="">Select Gender</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<!-- Blood Group -->
+
+<div class="form-group">
+
+<label for="blood">
+
+<i class="fa-solid fa-droplet"></i>
+
+Blood Group
+
+</label>
+
+<select id="blood">
+
+<option value="">Select Blood Group</option>
+
+<option>A+</option>
+
+<option>A-</option>
+
+<option>B+</option>
+
+<option>B-</option>
+
+<option>AB+</option>
+
+<option>AB-</option>
+
+<option>O+</option>
+
+<option>O-</option>
+
+</select>
+
+</div>
+
+<!-- Experience -->
+
+<div class="form-group">
+
+<label for="experience">
+
+<i class="fa-solid fa-briefcase"></i>
+
+Experience (Years)
+
+</label>
+
+<input
+type="number"
+id="experience"
+placeholder="0">
+
+</div>
+
+<!-- License Number -->
+
+<div class="form-group">
+
+<label for="license">
+
+<i class="fa-solid fa-id-card-clip"></i>
+
+License Number
+
+</label>
+
+<input
+type="text"
+id="license"
+placeholder="Enter License Number"
+required>
+
+</div>
+
+<!-- License Expiry -->
+
+<div class="form-group">
+
+<label for="expiry">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+License Expiry
+
+</label>
+
+<input
+type="date"
+id="expiry">
+
+</div>
+<!-- Vehicle Assignment -->
+
+<div class="form-group">
+
+<label for="vehicle">
+
+<i class="fa-solid fa-truck"></i>
+
+Assigned Vehicle
+
+</label>
+
+<select id="vehicle">
+
+<option value="">Select Vehicle</option>
+
+<option>Truck MH12AB1234</option>
+
+<option>Truck GJ01CD5678</option>
+
+<option>Mini Truck RJ14EF9999</option>
+
+<option>Bus MH20KL4567</option>
+
+</select>
+
+</div>
+
+<!-- Employment Type -->
+
+<div class="form-group">
+
+<label for="employment">
+
+<i class="fa-solid fa-user-tie"></i>
+
+Employment Type
+
+</label>
+
+<select id="employment">
+
+<option value="">Select Employment Type</option>
+
+<option>Full Time</option>
+
+<option>Part Time</option>
+
+<option>Contract</option>
+
+<option>Temporary</option>
+
+</select>
+
+</div>
+
+<!-- Salary -->
+
+<div class="form-group">
+
+<label for="salary">
+
+<i class="fa-solid fa-indian-rupee-sign"></i>
+
+Monthly Salary
+
+</label>
+
+<input
+type="number"
+id="salary"
+placeholder="Enter Monthly Salary">
+
+</div>
+
+<!-- Emergency Contact -->
+
+<div class="form-group">
+
+<label for="emergency">
+
+<i class="fa-solid fa-phone-volume"></i>
+
+Emergency Contact
+
+</label>
+
+<input
+type="tel"
+id="emergency"
+placeholder="+91 9876543210">
+
+</div>
+
+<!-- Address -->
+
+<div class="form-group full-width">
+
+<label for="address">
+
+<i class="fa-solid fa-location-dot"></i>
+
+Residential Address
+
+</label>
+
+<textarea
+id="address"
+rows="4"
+placeholder="Enter Driver Address"></textarea>
+
+</div>
+
+<!-- Driver Photo -->
+
+<div class="form-group full-width">
+
+<label for="photo">
+
+<i class="fa-solid fa-camera"></i>
+
+Upload Driver Photo
+
+</label>
+
+<input
+type="file"
+id="photo"
+accept="image/*">
+
+</div>
+
+<!-- Aadhaar Number -->
+
+<div class="form-group">
+
+<label for="aadhaar">
+
+<i class="fa-solid fa-address-card"></i>
+
+Aadhaar Number
+
+</label>
+
+<input
+type="text"
+id="aadhaar"
+placeholder="XXXX XXXX XXXX">
+
+</div>
+
+<!-- PAN Number -->
+
+<div class="form-group">
+
+<label for="pan">
+
+<i class="fa-solid fa-id-badge"></i>
+
+PAN Number
+
+</label>
+
+<input
+type="text"
+id="pan"
+placeholder="ABCDE1234F">
+
+</div>
+
+<!-- Joining Date -->
+
+<div class="form-group">
+
+<label for="joining">
+
+<i class="fa-solid fa-calendar-plus"></i>
+
+Joining Date
+
+</label>
+
+<input
+type="date"
+id="joining">
+
+</div>
+
+<!-- Driver Status -->
+
+<div class="form-group">
+
+<label for="status">
+
+<i class="fa-solid fa-circle-check"></i>
+
+Driver Status
+
+</label>
+
+<select id="status">
+
+<option>Active</option>
+
+<option>On Leave</option>
+
+<option>Suspended</option>
+
+<option>Inactive</option>
+
+</select>
+
+</div>
+
+<!-- Notes -->
+
+<div class="form-group full-width">
+
+<label for="notes">
+
+<i class="fa-solid fa-note-sticky"></i>
+
+Additional Notes
+
+</label>
+
+<textarea
+id="notes"
+rows="6"
+placeholder="Enter any additional information regarding the driver..."></textarea>
+
+</div>
+
+</div>
+
+<!-- Buttons -->
+
+<div class="button-group">
+
+<button
+  type="button"
+  class="save-btn"
+  onclick="window.location.href='drivers.html';"
+>
+  <i class="fa-solid fa-floppy-disk"></i>
+  Save Driver
+</button>
+
+<button
+type="reset"
+class="reset-btn">
+
+<i class="fa-solid fa-rotate-left"></i>
+
+Reset
+
+</button>
+
+<a
+href="drivers.html"
+class="cancel-btn">
+
+<i class="fa-solid fa-xmark"></i>
+
+Cancel
+
+</a>
+
+</div>
+
+</form>
+
+</section>
+
+</main>
+
+</div>
+
+</body>
+
+</html>

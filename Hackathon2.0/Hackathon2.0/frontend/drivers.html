@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TransitOps | Driver Management</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<div class="logo">
+<h2>🚚 TransitOps</h2>
+<p>Smart Transport</p>
+</div>
+
+<ul class="menu">
+
+<li><a href="index.html"><i class="fa-solid fa-house"></i><span>Dashboard</span></a></li>
+<li><a href="vehicles.html"><i class="fa-solid fa-truck"></i><span>Vehicles</span></a></li>
+<li class="active"><a href="drivers.html"><i class="fa-solid fa-id-card"></i><span>Drivers</span></a></li>
+<li><a href="trips.html"><i class="fa-solid fa-route"></i><span>Trips</span></a></li>
+<li><a href="maintenance.html"><i class="fa-solid fa-screwdriver-wrench"></i><span>Maintenance</span></a></li>
+<li><a href="fuel.html"><i class="fa-solid fa-gas-pump"></i><span>Fuel</span></a></li>
+<li><a href="expenses.html"><i class="fa-solid fa-wallet"></i><span>Expenses</span></a></li>
+<li><a href="reports.html"><i class="fa-solid fa-chart-column"></i><span>Reports</span></a></li>
+<li><a href="profile.html"><i class="fa-solid fa-user"></i><span>Profile</span></a></li>
+
+</ul>
+
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+
+<div>
+<h1>Driver Management</h1>
+<p>Manage all registered drivers and their assignments.</p>
+</div>
+
+<div class="topbar-right">
+
+<input type="search" placeholder="Search Driver">
+
+<a href="adddrivers.html">
+  <button class="btn" type="button">
+    <i class="fa-solid fa-user-plus"></i>
+    Add Driver
+  </button>
+</a>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<i class="fa-solid fa-users"></i>
+<h2>82</h2>
+<p>Total Drivers</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-circle-check"></i>
+<h2>65</h2>
+<p>Available</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-route"></i>
+<h2>14</h2>
+<p>On Trip</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-calendar-xmark"></i>
+<h2>3</h2>
+<p>On Leave</p>
+</div>
+
+</section>
+
+<section class="panel">
+
+<div class="panel-header">
+
+<h2>Driver List</h2>
+
+<select>
+<option>All Status</option>
+<option>Available</option>
+<option>On Trip</option>
+<option>On Leave</option>
+</select>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Driver ID</th>
+<th>Name</th>
+<th>Phone</th>
+<th>License No.</th>
+<th>Assigned Vehicle</th>
+<th>Experience</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>DR001</td>
+<td>Rahul Patel</td>
+<td>+91 9876543210</td>
+<td>GJDL102345</td>
+<td>GJ01AB1234</td>
+<td>8 Years</td>
+<td>Available</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>DR002</td>
+<td>Amit Sharma</td>
+<td>+91 9988776655</td>
+<td>MHDL201245</td>
+<td>MH12XY5678</td>
+<td>6 Years</td>
+<td>On Trip</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>DR003</td>
+<td>Rakesh Kumar</td>
+<td>+91 9012345678</td>
+<td>RJDL305478</td>
+<td>RJ14PQ2233</td>
+<td>10 Years</td>
+<td>Available</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>DR004</td>
+<td>Deepak Singh</td>
+<td>+91 9123456780</td>
+<td>GJDL401258</td>
+<td>GJ18EF4521</td>
+<td>5 Years</td>
+<td>On Leave</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+<tr>
+<td>DR005</td>
+<td>Vikas Mehta</td>
+<td>+91 9876501234</td>
+<td>MHDL509874</td>
+<td>MH20KL4523</td>
+<td>7 Years</td>
+<td>Available</td>
+<td>
+<button>View</button>
+<button>Edit</button>
+</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="panel">
+
+<h2>Driver Performance</h2>
+
+<ul class="summary-list">
+
+<li>Trips Completed : <strong>1,248</strong></li>
+<li>Average Rating : <strong>4.8/5</strong></li>
+<li>Average Experience : <strong>7 Years</strong></li>
+<li>Available Drivers : <strong>65</strong></li>
+<li>Drivers on Trip : <strong>14</strong></li>
+<li>Drivers on Leave : <strong>3</strong></li>
+
+</ul>
+
+</div>
+
+<div class="panel">
+
+<h2>License Renewal Alerts</h2>
+
+<table>
+
+<tr>
+<th>Driver</th>
+<th>License No.</th>
+<th>Expiry Date</th>
+</tr>
+
+<tr>
+<td>Rahul Patel</td>
+<td>GJDL102345</td>
+<td>20 Jul 2026</td>
+</tr>
+
+<tr>
+<td>Amit Sharma</td>
+<td>MHDL201245</td>
+<td>05 Aug 2026</td>
+</tr>
+
+<tr>
+<td>Deepak Singh</td>
+<td>GJDL401258</td>
+<td>18 Aug 2026</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer class="footer">
+<p>© 2026 TransitOps Smart Transport Operation Platform. All Rights Reserved.</p>
+</footer>
+
+</main>
+
+</div>
+
+</body>
+</html>
